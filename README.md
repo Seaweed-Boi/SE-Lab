@@ -34,3 +34,31 @@
 - [Chat History](<lab4/Lab-4_Chat_History_Rhythm_Tap.docx>)
 - [Before Video](lab4/before.mov)
 - [After Video](lab4/after.mov)
+
+## Lab 5
+
+- [README](lab5/README.md)
+- [Parking Lot System](lab5/parking_lot_system.py)
+- [Parking Manifest](lab5/parking_manifest.txt)
+- [Issues](lab5/issues.md)
+- [Pylint Report](lab5/pylint_report.txt)
+- [Flake8 Report](lab5/flake8_report.txt)
+- [Bandit Report](lab5/bandit_report.txt)
+- [Reflection](lab5/reflection.md)
+
+## Lab 6
+
+- [README](lab6/README.md)
+- [Self Storage](lab6/self_storage.py)
+- [Code Coverage Test](lab6/CodeCoverageTest_PES1UG24CS182_self_storage.py)
+- [Branch Coverage Test](lab6/BranchCoverageTest_PES1UG24CS182_self_storage.py)
+- [Screenshots: Before](lab6/ss/before)
+- [Screenshots: Line Coverage](lab6/ss/line_coverage)
+- [Screenshots: Branch Coverage](lab6/ss/branch_coverage)
+
+## Lab 7
+
+- [README](lab7/README.md)
+- [Self Storage](lab7/self_storage.py)
+- [Tests](lab7/test_self_storage.py)
+- [Screenshots](lab7/ss)
